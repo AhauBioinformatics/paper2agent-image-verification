@@ -1,22 +1,22 @@
 # Gaps in automated verification by Paper2Agent
 
-We studied image verification as described in the [Paper2Agent specification](https://github.com/jmiao24/Paper2Agent/blob/37ecd69be6a16e2dfdf7bc7cece39bf28187a364/agents/test-verifier-improver.md#L548-L564). Using the histone modification example from the [AlphaGenome Visualization Modality Tour](https://github.com/google-deepmind/alphagenome/blob/main/colabs/v1/visualization_modality_tour.ipynb), we examined how tissue omission and track rearrangement affect perceptual hash (pHash) distances.
+We studied automated verification as described in the [Paper2Agent specification](https://github.com/jmiao24/Paper2Agent/blob/37ecd69be6a16e2dfdf7bc7cece39bf28187a364/agents/test-verifier-improver.md#L548-L564). Using the histone modification example from the [AlphaGenome Visualization Modality Tour](https://github.com/google-deepmind/alphagenome/blob/main/colabs/v1/visualization_modality_tour.ipynb), we examined how tissue omission and track rearrangement affect perceptual hash (pHash) distances.
 
 ## Repository structure
 
 ```text
-data/            Reference images, plotting outputs, predictions and metadata
-src/             Image processing, perceptual hashing and distance calculations
-experiments/     Image verification experiments
-visualization/   Low-frequency reconstruction and correlation analysis
-results/         Experiment tables and generated files
-run.py           Analysis and verification entry point
-requirements.txt Python dependencies with pinned versions
+data/             Reference images, plotting outputs, predictions and metadata
+experiments/      Image verification experiments
+results/          Experiment tables and generated files
+src/              Image processing, perceptual hashing and distance calculations
+visualization/    Low-frequency reconstruction and correlation analysis
+requirements.txt  Python dependencies with pinned versions
+run.py            Analysis and verification entry point
 ```
 
 ## Installation
 
-Use Python 3.12. Run both commands from the repository root.
+Use Python 3.12. From the repository root, install the dependencies.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -28,7 +28,7 @@ python -m pip install -r requirements.txt
 python run.py
 ```
 
-The analysis runs offline from saved outputs without a GPU or API key (about 10 seconds on Windows with Python 3.12.16).
+The analysis uses the provided data and can be performed offline without a GPU or an API key.
 
 ## Experiments
 
