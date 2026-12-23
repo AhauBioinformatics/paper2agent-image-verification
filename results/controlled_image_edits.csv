@@ -1,0 +1,14 @@
+row,condition,source,group,tissues,has_h3k9ac,has_tss,reordered,target_bits,target_verdict,local_min_bits,local_nearest_cells,local_verdict,notebook_min_bits,notebook_nearest_cells,notebook_verdict
+1,No TSS lines,edited,incomplete,3,True,False,False,4,PASS,2,55,PASS,4,55,PASS
+2,No text labels,edited,incomplete,3,True,True,False,2,PASS,2,55,PASS,2,55,PASS
+3,Omit transverse colon,edited,incomplete,2,True,True,False,2,PASS,4,55,PASS,2,55,PASS
+4,No H3K9ac,edited,incomplete,3,False,True,False,6,PASS,8,55,PASS,4,55,PASS
+5,Sigmoid only,edited,incomplete,1,False,True,False,12,PASS,12,55,PASS,14,55,PASS
+6,"Sigmoid, no TSS",edited,incomplete,1,False,False,False,12,PASS,12,55,PASS,14,55,PASS
+7,Mucosa only,edited,incomplete,1,True,True,False,14,PASS,16,55,PASS,14,55,PASS
+8,Initial output,observed,incomplete,1,False,False,False,18,PASS,18,55,PASS,18,55,PASS
+9,Recolour tracks,edited,complete,3,True,True,False,12,PASS,14,55,PASS,10,55,PASS
+10,By tissue only,edited,complete,3,True,True,True,22,FAIL,22,55,FAIL,22,55,FAIL
+11,By tissue + style,edited,complete,3,True,False,True,26,FAIL,26,"14,67,69",FAIL,26,"28,55",FAIL
+12,Reverse marks,edited,complete,3,True,True,True,28,FAIL,24,"14,46,67",FAIL,22,14,FAIL
+13,Manual rerun,observed,complete,3,True,False,True,32,FAIL,22,"14,46",FAIL,24,69,FAIL

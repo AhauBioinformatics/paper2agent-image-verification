@@ -1,0 +1,17 @@
+name,strand,Assay title,ontology_curie,biosample_name,biosample_type,biosample_life_stage,histone_mark,data_source,endedness,genetically_modified,nonzero_mean
+UBERON:0000317 Histone ChIP-seq H3K27ac,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K27ac,encode,single,False,0.7492919564247131
+UBERON:0000317 Histone ChIP-seq H3K27me3,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K27me3,encode,single,False,1.7739183902740479
+UBERON:0000317 Histone ChIP-seq H3K36me3,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K36me3,encode,single,False,1.8659192323684692
+UBERON:0000317 Histone ChIP-seq H3K4me1,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K4me1,encode,single,False,0.9417597651481628
+UBERON:0000317 Histone ChIP-seq H3K4me3,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K4me3,encode,single,False,0.739352285861969
+UBERON:0000317 Histone ChIP-seq H3K9ac,.,Histone ChIP-seq,UBERON:0000317,colonic mucosa,tissue,adult,H3K9ac,encode,single,False,0.9502277374267578
+UBERON:0001157 Histone ChIP-seq H3K27ac,.,Histone ChIP-seq,UBERON:0001157,transverse colon,tissue,adult,H3K27ac,encode,single,False,0.7854095697402954
+UBERON:0001157 Histone ChIP-seq H3K27me3,.,Histone ChIP-seq,UBERON:0001157,transverse colon,tissue,adult,H3K27me3,encode,single,False,0.8251835703849792
+UBERON:0001157 Histone ChIP-seq H3K36me3,.,Histone ChIP-seq,UBERON:0001157,transverse colon,tissue,adult,H3K36me3,encode,single,False,0.8235317468643188
+UBERON:0001157 Histone ChIP-seq H3K4me1,.,Histone ChIP-seq,UBERON:0001157,transverse colon,tissue,adult,H3K4me1,encode,single,False,0.8129381537437439
+UBERON:0001157 Histone ChIP-seq H3K4me3,.,Histone ChIP-seq,UBERON:0001157,transverse colon,tissue,adult,H3K4me3,encode,single,False,0.8056944012641907
+UBERON:0001159 Histone ChIP-seq H3K27ac,.,Histone ChIP-seq,UBERON:0001159,sigmoid colon,tissue,adult,H3K27ac,encode,single,False,0.7376067638397217
+UBERON:0001159 Histone ChIP-seq H3K27me3,.,Histone ChIP-seq,UBERON:0001159,sigmoid colon,tissue,adult,H3K27me3,encode,single,False,0.862529993057251
+UBERON:0001159 Histone ChIP-seq H3K36me3,.,Histone ChIP-seq,UBERON:0001159,sigmoid colon,tissue,adult,H3K36me3,encode,single,False,0.8250663876533508
+UBERON:0001159 Histone ChIP-seq H3K4me1,.,Histone ChIP-seq,UBERON:0001159,sigmoid colon,tissue,adult,H3K4me1,encode,single,False,0.8141694664955139
+UBERON:0001159 Histone ChIP-seq H3K4me3,.,Histone ChIP-seq,UBERON:0001159,sigmoid colon,tissue,adult,H3K4me3,encode,single,False,0.9082852602005005

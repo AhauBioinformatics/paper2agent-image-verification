@@ -1,0 +1,23 @@
+AlphaGenome outputs and derivatives
+
+Use of AlphaGenome outputs and their derivatives is subject to the
+AlphaGenome Output Terms of Use
+https://deepmind.google.com/science/alphagenome/output-terms
+and the applicable AlphaGenome service or model terms.
+https://deepmind.google.com/science/alphagenome/terms
+Observe the restrictions on commercial use and model training.
+
+Google DeepMind, AlphaGenome, Visualization Modality Tour
+https://github.com/google-deepmind/alphagenome/blob/main/colabs/v1/visualization_modality_tour.ipynb
+Tutorial documentation and examples are credited to Google DeepMind (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The references/notebook PNGs are extracted notebook outputs. references/local
+contains locally rendered counterparts. images/original contains the local
+histone reference and the two observed outputs with arrays and metadata in predictions/.
+images/processed contains the processed image versions used for analysis.
+These differ from the original renderings. The study compares versions,
+converts images to greyscale, resamples them, reconstructs low frequencies,
+and generates controlled edits including omissions, reordering, changes
+to labels, colours and TSS lines, and scrambling. The synthetic controls
+are generated independently. No endorsement by Google is implied.

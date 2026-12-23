@@ -1,0 +1,7 @@
+version,sample,phash_hex,target_bits,target_verdict,local_min_bits,local_nearest_cells,local_verdict,notebook_min_bits,notebook_nearest_cells,notebook_verdict,local_histone_bits,notebook_histone_bits
+original,histone_reference,e9869269e6967196,0,PASS,0,55,PASS,4,55,PASS,0,4
+original,initial_output,edcee638e4166189,18,PASS,18,55,PASS,18,55,PASS,18,18
+original,manual_rerun,eb6ce494b696aa28,32,FAIL,20,"14,46",FAIL,24,"14,46,69",FAIL,32,32
+processed,histone_reference,ed869269e6967096,0,PASS,2,55,PASS,2,55,PASS,2,2
+processed,initial_output,edcee638e4166189,18,PASS,18,55,PASS,18,55,PASS,18,18
+processed,manual_rerun,eb6cc496b696aa28,32,FAIL,22,"14,46",FAIL,24,69,FAIL,32,32
