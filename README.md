@@ -56,3 +56,10 @@ The [reference sets](data/references/) contain 11 locally rendered images and 11
 ## Acknowledgements
 
 The analysis uses [ImageHash](https://github.com/JohannesBuchner/imagehash) and Google DeepMind’s [AlphaGenome tutorial](https://www.alphagenomedocs.com/colabs/v1/visualization_modality_tour.html). AlphaGenome outputs and derivatives are subject to the [AlphaGenome Output Terms of Use](https://deepmind.google.com/science/alphagenome/output-terms) and applicable service terms. See [NOTICE.txt](data/NOTICE.txt) for provenance and modifications.
+
+## Contact
+
+If you have any questions or suggestions regarding this work, please feel free to contact us:
+
+- **Jiajie Lyu**: [jiajielyu@stu.ahau.edu.cn](mailto:jiajielyu@stu.ahau.edu.cn)
+- **Zhenyu Yue**: [zhenyuyue@ahau.edu.cn](mailto:zhenyuyue@ahau.edu.cn)
